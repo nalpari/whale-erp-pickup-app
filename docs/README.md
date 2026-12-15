@@ -3,6 +3,7 @@
 | 파일 | 내용 | 누가 고치나 |
 | --- | --- | --- |
 | [progress.md](progress.md) | 계획(명세 보관소 「WHALE ERP PICKUP」)과 현재 코드를 비교한 결과, 다음에 할 일 | 앱 코드를 바꾸는 커밋마다 |
+| [webview-checklist.md](webview-checklist.md) | 웹뷰(하이브리드) 앱에서 직원 앱이 겪은 문제와 해결 방법 점검표 | 새 문제를 겪거나 고쳤을 때 |
 
 계획은 저장소에 복사하지 않고 명세 보관소 「WHALE ERP PICKUP」(PRD · 요구사항 · 기능 · 명세 · 정책)를 기준으로 한다. 화면 퍼블리싱은 `nalpari/whale-erp-pickup-app-pub`에 있다.
 
